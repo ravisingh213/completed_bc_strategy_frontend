@@ -1,0 +1,176 @@
+.pastyear-scope {
+  h4 {
+    margin-top: 0px;
+  }
+  .ant-card-body {
+    padding: 16px;
+  }
+
+  .ant-radio-group {
+    label.ant-radio-wrapper {
+      margin-bottom: 10px;
+    }
+  }
+
+  .ant-form-item {
+    margin-bottom: 10px !important;
+  }
+}
+
+.timeline-container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+
+  .timeline-bar {
+    display: flex;
+    width: calc(100% - 30px);
+    height: 40px;
+    margin-bottom: 0px;
+  }
+
+  .progress {
+    height: 100%;
+
+    &.achieved {
+      background: #356683;
+      position: relative;
+      border-top-left-radius: 6px;
+
+      &::before,
+      &::after {
+        content: '';
+        position: absolute;
+        width: 15px;
+        height: 15px;
+        background-color: #356683;
+        top: -20px;
+        border-radius: 15px 15px 0px 15px;
+        rotate: 40deg;
+      }
+
+      &::before {
+        left: -6px;
+      }
+
+      &::after {
+        right: -6px;
+      }
+    }
+
+    &.remaining {
+      background: #b1c4cf;
+      position: relative;
+      border-top-right-radius: 6px;
+
+      &::after {
+        content: '';
+        position: absolute;
+        right: -6px;
+        width: 15px;
+        height: 15px;
+        background-color: #b1c4cf;
+        top: -20px;
+        border-radius: 15px 15px 0px 15px;
+        rotate: 40deg;
+      }
+    }
+  }
+
+  .timeline-labels {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 0px;
+    border-top: 1px solid #000;
+    padding-top: 5px;
+
+    span {
+      display: block;
+      position: relative;
+      box-sizing: border-box;
+
+      &::before {
+        content: '';
+        position: absolute;
+        background: black;
+        width: 1px;
+        height: 10px;
+        left: 0;
+        right: 0;
+        margin: 0 auto;
+        top: -10px;
+      }
+    }
+
+    span:first-child::before {
+      left: 0px;
+    }
+
+    span:last-child::before {
+      right: 0px;
+    }
+  }
+  .timeline-labels2 {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 0px;
+    padding-top: 5px;
+
+    span:first-child::before {
+      left: 0px;
+    }
+
+    span:last-child::before {
+      right: 0px;
+    }
+  }
+
+  .timeline-footer {
+    margin-top: 50px;
+    font-size: 14px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10%;
+    padding-right: 10%;
+    width: 100%;
+  }
+}
+
+.progress {
+  position: relative;
+}
+
+.progress-text {
+  position: absolute;
+  top: -45px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.timeline-bar {
+  margin-top: 30px;
+}
+
+.previewTags {
+  flex-wrap: wrap;
+  .ant-tag {
+    color: #000 !important;
+  }
+}
+
+.selectScope {
+  .ant-select-single {
+    min-height: 40px !important;
+  }
+}
+
+.disabled-radio-text {
+  color: rgba(0, 0, 0, 0.85) !important;
+}

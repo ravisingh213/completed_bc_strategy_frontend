@@ -1,0 +1,287 @@
+.prioritycoll-head {
+  background: rgb(111, 184, 106);
+  background: linear-gradient(
+    90deg,
+    #91C577 13%,  // Green
+    #F1C21B 49%,  // Yellow
+    #DA1E28 90%   // Red
+  );
+
+  height: 24px;
+  flex-grow: 1;
+  border-radius: 40px;
+  margin-left: 30px;
+  position: relative;
+
+  .pointci {
+    position: absolute;
+    background-color: #fff;
+    width: 1px;
+    height: 6px;
+    bottom: 0;
+    &.pointci.pointone {
+      left: 16.66%;
+      bottom: 0;
+    }
+    &.pointci.pointthree {
+      right: 16.66%;
+    }
+    &.pointci.pointtwo {
+      left: 50%;
+    }
+  }
+  .circle-pointer {
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #fff;
+    background: #000;
+    border-radius: 50%;
+    left: 49.2%;
+    bottom: 5px;
+  }
+}
+.priority-rates p {
+  margin: 0;
+  padding: 0;
+}
+.priority-rates {
+ .info__txt {
+
+ }
+ .divider {
+  width: 1px;
+  height: auto !important;
+  background-color: #ccc;
+  margin-left: 10px !important;
+  margin-right: 10px !important;
+ }
+
+}
+
+.scopedes {
+  padding: 5px;
+  background-color: #eee;
+  border-radius: 10px;
+  margin-top: 5px;
+  text-align: center;
+}
+.scopedes div {
+  font-weight: 600;
+  font-size: 18px;
+}
+.greentxt {
+  color: #11c503;
+}
+.scopedes div p {
+  font-size: 16px;
+  font-weight: 400;
+}
+.boldtxt {
+  font-weight: 600;
+}
+
+.info__txt {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+  justify-items: baseline;
+  align-items: baseline;
+  align-content: baseline;
+
+  span {
+    // width: auto !important;
+    max-width: fit-content;
+    margin-left: 3px;
+    margin-top: auto;
+  }
+}
+
+.ant-card-extra {
+  flex-grow: 1;
+}
+.campaignlist {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  .ant-select {
+    width: 150px;
+  }
+}
+
+.SDG-priority {
+  margin-top: 20px;
+  .ant-card-extra {
+    margin-left: auto;
+    flex-grow: initial;
+  }
+  h4 {
+    margin-top: 0px;
+  }
+}
+.sdgimg {
+  img {
+    width: 87px;
+  }
+}
+.extentiontextpriority {
+  display: flex;
+  align-items: center;
+  div {
+    margin-right: 10px;
+    color: #557f97;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 5px;
+      background-color: #011b2a;
+    }
+    span.um-pr {
+      background-color: #F1C21B;
+    }
+    span.mm-pr {
+      background-color: #DA1E28;
+    }
+    span.emp-pr {
+      background-color: #91C577;
+    }
+  }
+}
+.SDG_priority_card {
+  .ant-card-extra {
+    display: flex;
+    width: 100%;
+    .campaignlist {
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+      align-items: center;
+
+      .ant-select {
+        width: 25%;
+        min-height: 40px!important;
+      }
+    }
+  }
+}
+.pannelStyle {
+  .ant-card-head {
+    .ant-card-head-wrapper {
+      display: flex;
+      flex-grow: 1;
+      justify-content: space-between;
+      align-items: center;
+      .ant-card-extra {
+        max-width: fit-content;
+        margin-left: auto;
+        flex-grow: inherit;
+      }
+    }
+  }
+}
+.ant-card-extra {
+  margin-left: auto;
+  flex-grow: inherit;
+}
+.actItems {
+  margin-right: 10px;
+}
+.actionItems {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: auto;
+  p {
+    margin: 0px;
+    width: 85% !important;
+  }
+  span {
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50%;
+    margin-left: auto;
+    &.greendot {
+      width: 10px !important;
+      background-color: #92c578;
+    }
+    &.reddot {
+      width: 10px !important;
+      background-color: #ff0000;
+    }
+    &.yellowdot {
+      width: 10px !important;
+      background-color: #fcc30b;
+    }
+  }
+}
+
+.items_action {
+  margin-top: 15px;
+  .ant-card-body {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    align-items: center;
+  }
+  .ac-itemschecks {
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+  }
+  .ac-itemsselect {
+    width: 150px;
+  }
+}
+
+.ms-auto {
+  margin-left: auto;
+}
+
+.panelChild {
+  .ant-collapse-content-box {
+    border-radius: 8px;
+    width: calc(100% - 225px);
+    .collpaserating {
+      border: 1px solid #ccc;
+      padding: 0px !important;
+      border-radius: 8px;
+  }
+  }
+}
+.pannelStyle {
+  .ant-card {
+      .ant-collapse {
+          .ant-collapse-borderless {
+              background-color: white!important;
+          }
+      }
+      .ant-collapse-item {
+          .ant-collapse-content {
+              justify-items: end;
+              max-width: 100%;
+              margin-left: auto;
+          }
+      }
+
+  }
+}
+.panelChild {
+  .industryAverage {
+    text-align: center !important;
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+}
+
+.mapBar {
+ .analyticCoHeader {
+  .headname {
+    max-width: 170px !important;
+  }
+ } 
+}

@@ -1,0 +1,251 @@
+.credit-container {
+  .ant-card {
+    width: 100%;
+  }
+  .ant-card-head-title {
+    font-size: 16px;
+    color: #282a3a;
+  }
+}
+
+.anticon-shopping {
+  font-size: 26px;
+  margin-left: 10px;
+}
+
+.credit-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  .filter-dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 4px;
+    width: 50%;
+    .ant-select {
+      margin-left: 6px;
+      width: 50%;
+      min-height: 40px !important;
+    }
+
+    .credit_Autocomplete {
+      width: 70%;
+
+      .ant-input {
+        height: 40px;
+      }
+      .ant-input-outlined {
+        width: 100% !important;
+      }
+    }
+    button {
+      padding: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}
+
+.location__lists {
+  margin-top: 20px;
+  .loca__img {
+    border-radius: 6px;
+    overflow: hidden;
+    height: 130px;
+    img {
+      min-width: 80px !important;
+      min-height: 91px !important;
+      width: 90% !important;
+      height: 90% !important;
+      border-radius: 5% !important;
+    }
+  }
+}
+
+.credit-card-txt {
+  padding-left: 20px;
+  min-height: 100% !important;
+  display: flex;
+  flex-direction: column;
+
+  .creditcardHed {
+    min-height: 80px;
+    h3 {
+      margin: 10px 0 20px 0;
+      font-size: 14px;
+      font-weight: 700;
+      color: #5b5d6b;
+    }
+    h4 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #282a3a;
+    }
+    .custom-tag {
+      font-size: 12px;
+      font-weight: 500;
+      color: #282a3a;
+    }
+    span {
+      font-size: 12px;
+      font-weight: 500;
+      color: #282a3a;
+    }
+  }
+  .about-service {
+    overflow: auto;
+    flex-grow: 1;
+  }
+  .details-btn {
+    margin-top: auto;
+    max-width: 100px !important;
+    height: 44px;
+  }
+}
+
+.location__lists {
+  h4 {
+    margin: 0px;
+    font-size: 18px;
+  }
+}
+
+.btn-credits {
+  display: flex;
+  justify-content: end;
+  .ant-btn {
+    margin-left: 10px;
+  }
+
+  .ant-btn-default {
+    background: #e6ecf0;
+    height: 44px;
+    padding: 12px 24px;
+    border-radius: 4px;
+    color: #000;
+  }
+}
+
+.ant-card-bordered {
+  border-color: #d2d4da;
+}
+.credit-locationMap {
+  padding-left: 20px;
+}
+
+.carousel .thumbs-wrapper {
+  margin: 0px;
+  .thumbs {
+    padding: 0;
+    margin: 20px 0 0 0;
+  }
+}
+
+.thumblogos {
+  padding: 10px 0;
+  margin-right: 20px !important;
+  width: 108px;
+  height: 108px;
+  overflow: hidden;
+  img {
+    max-width: 108px;
+  }
+}
+
+.listDetails {
+  margin-top: 30px;
+  ul {
+    li {
+      padding: 5px 0;
+    }
+  }
+}
+
+.mt-3 {
+  margin-top: 30px;
+}
+
+.questionnaire-colla {
+  .ant-collapse {
+    .ant-collapse-item {
+      margin-bottom: 15px;
+    }
+    margin: 0;
+    border: 0;
+    .ant-collapse-header {
+      // padding: 10px 20px !important;
+      margin-bottom: 0;
+    }
+    .ant-collapse-content {
+      border-top: 0px;
+      margin: 0 20px;
+      text-align: justify;
+    }
+    .ant-collapse-header .ant-collapse-expand-icon {
+      display: none !important;
+    }
+  }
+}
+
+.questionnaire-type {
+  display: flex;
+  margin-bottom: 15px;
+  align-items: baseline;
+  p {
+    flex-grow: 1;
+    margin: 0px;
+    padding: 0px;
+  }
+  .checkquestions {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    .yescheck {
+      margin-right: 10px;
+    }
+  }
+
+  .ant-checkbox {
+    .ant-checkbox-inner {
+      width: 24px;
+      height: 24px;
+    }
+    .ant-checkbox-inner:after {
+      top: 45%;
+      inset-inline-start: 38%;
+    }
+  }
+
+  .nocheck {
+    .ant-checkbox {
+      &.ant-checkbox-checked {
+        .ant-checkbox-inner {
+          background-color: #ff0000 !important;
+          border-color: #ff0000;
+        }
+      }
+      .ant-checkbox-inner {
+        border: 1px solid #ff0000;
+      }
+    }
+  }
+  .ant-form-item-control-input-content {
+    display: flex;
+    flex-direction: column;
+  }
+}
+// .questions-box {
+// }
+.other_textArea {
+  .ant-form-item {
+    min-width: 100%;
+  }
+}
+
+.projectshow {
+  font-size: '16px';
+  font-weight: 700;
+}

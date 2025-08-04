@@ -1,0 +1,131 @@
+.menuItemsDrop {
+  display: flex;
+  align-items: center;
+  span {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #d3eec6;
+    font-weight: 600;
+    color: #000;
+    line-height: 24px;
+    text-align: center;
+    margin-right: 5px;
+    font-size: 12px;
+  }
+}
+
+.dropdownSpace {
+  border: 1px solid #ccc;
+  padding: 7px 10px;
+  border-radius: 4px;
+  margin-left: 10px;
+}
+
+.ESGFilters {
+  display: flex;
+  width: 100.9%;
+  justify-content: end;
+  align-items: center;
+  .ant-space-item {
+    .span {
+      font-size: 12px;
+      font-weight: 700;
+      color: #000000;
+    }
+  }
+  .ant-select {
+    margin-left: 10px;
+    min-height: 40px !important;
+    display: flex;
+    align-items: center;
+  }
+  button {
+    margin-left: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+.ant-card-body {
+  padding: 15px;
+}
+
+.ESGServices {
+  margin-top: 10px;
+  .loca__img {
+    overflow: hidden;
+    border-radius: 6px;
+    height: 130px;
+    img {
+      min-width: 80px;
+      min-height: 91px;
+      width: 100%;
+      height: 100%;
+    }
+  }
+  .ant-card-body {
+    padding: 15px !important;
+  }
+}
+
+.creditcardHed {
+  h3 {
+    margin: 10px 0 20px 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #5b5d6b;
+  }
+  .custom-tag {
+    font-size: 12px;
+    font-weight: 500;
+    color: #282a3a;
+  }
+}
+.pagonation-con {
+  display: flex;
+  justify-content: end;
+}
+
+.custom-search-container {
+  position: relative;
+  width: 300px;
+}
+
+.custom-search-input {
+  width: 100%;
+  padding: 10px 40px 10px 15px;
+  border: 1.5px solid #d3cdcd;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.custom-search-input:focus {
+  border-color: #4096ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.custom-search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  pointer-events: none;
+}
+
+.ESG_Card {
+  .ant-card .ant-card-head {
+    width: 100.9% !important;
+  }
+}
+
+.ESG_Service_page {
+  .ant-card-extra {
+    margin-right: 11px !important;
+  }
+}

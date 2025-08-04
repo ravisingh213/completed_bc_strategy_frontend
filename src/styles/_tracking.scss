@@ -1,0 +1,148 @@
+.ant-table-thead {
+  th {
+    background-color: #f3f4f8 !important;
+  }
+}
+
+h2 {
+  margin-top: 0px;
+}
+
+.cardTile {
+  display: flex;
+  justify-content: space-between;
+  // border-bottom: 1px solid #eee;
+  margin-bottom: 20px;
+  .filterbuttons {
+    display: flex;
+  }
+}
+
+.mb-2 {
+  margin-bottom: 20px;
+}
+
+.strategy_d {
+  // .ant-card-body {
+  //   padding: 10px 16px;
+  // }
+  .card__Tile {
+    h2 {
+      font-size: 14px;
+      margin-bottom: 7px;
+      color: #777986;
+    }
+  }
+  .ant-card-body {
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    padding-bottom: 0px;
+    height: 186px !important;
+  }
+  .trackingbar {
+    .ant-card-body {
+        padding: 15px 15px 0 15px;
+      }
+  }
+}
+
+.sort__chart {
+  display: block;
+  margin-top: 0.3%;
+  margin-left: 5px;
+  .recharts-wrapper {
+    min-height: 130px !important;
+  }
+}
+
+.board-des {
+  display: flex;
+  // font-weight: 600;
+  // color: #777986;
+  align-items: center;
+}
+
+.ant-card-head-title {
+  font-weight: 700;
+  font-size: 21px;
+}
+
+.filterbuttons {
+  button {
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    margin: 0 7px;
+    color: #677489 !important;
+    border-color: #fff !important;
+    &:hover {
+      border: 1px solid #d9d9d9 !important;
+      color: #000 !important;
+    }
+    &.active-btn {
+      border: 1px solid #d9d9d9 !important;
+      color: #000 !important;
+    }
+  }
+}
+
+.allTracking {
+  margin: 20px 0 !important;
+  .selectWidth {
+    width: 15vw;
+  }
+}
+
+.selectCampaignWidth {
+  width: 20vw;
+}
+.ant-progress-inner {
+  height: 4px !important;
+}
+
+.tracking-label {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  line-height: 120%;
+}
+
+.tracking-stakeholder-label {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  line-height: 120%;
+}
+
+.member-count {
+  font-size: $font-size-xl;
+  font-weight: $font-weight-medium;
+  line-height: 120%;
+}
+
+.tracking-page {
+  .recharts-legend-item-text {
+    color: #000 !important;
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    padding: 5px;
+  }
+
+  .sendUser {
+    font-size: $font-size-sm !important;
+    font-weight: $font-weight-medium !important;
+    line-height: 120%;
+    margin-right: 24px;
+  }
+
+  .respondUser {
+    font-size: $font-size-sm !important;
+    font-weight: $font-weight-medium !important;
+    line-height: 120%;
+    margin-right: 21px;
+  }
+
+  .recharts-wrapper {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+}

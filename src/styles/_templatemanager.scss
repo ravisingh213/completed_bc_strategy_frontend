@@ -1,0 +1,36 @@
+.Add-btn-div {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  button {
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    gap: 10px;
+    background-color: #435b37;
+    color: #f3f4f8;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .campaign-btn {
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    gap: 10px;
+    background-color: #435b37;
+    color: #f3f4f8;
+  }
+}

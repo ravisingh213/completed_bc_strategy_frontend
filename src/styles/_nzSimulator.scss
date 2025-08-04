@@ -1,0 +1,107 @@
+.nzSimulatorSlider {
+  .ant-slider-handle::after,
+  .ant-slider-handle:hover::after,
+  .ant-slider-handle:focus::after,
+  .ant-slider-handle.ant-slider-handle-click-focused::after,
+  .ant-slider-handle.ant-slider-handle-dragging::after {
+    width: 16px !important;
+    height: 16px !important;
+    background-color: #ffffff !important;
+    box-shadow: 0 0 0 3px #073854 !important;
+  }
+
+  &:hover {
+    .ant-slider-track {
+      background-color: #073854 !important;
+    }
+  }
+}
+.ant-slider .ant-slider-handle::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  width: 10px;
+  height: 10px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: none;
+}
+.ant-slider-horizontal .ant-slider-handle {
+  inset-block-start: 0px;
+}
+.solutionsDiv {
+  width: 100%;
+  background-color: #d3eec6;
+  height: fit-content;
+  padding: 20px;
+  border-radius: 10px;
+  min-height: 210px;
+  border-radius: 10px;
+  border: 1px solid #d2d4da;
+  color: #282a3a;
+  font-family: Montserrat;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%;
+  .solutionTitle {
+    padding-left: 10px;
+  }
+}
+.impactSection {
+  display: flex;
+  width: 169.833px;
+  height: 49px;
+  padding: 12px 15px;
+  align-items: center;
+  gap: 10px;
+  height: 50px;
+  padding: 12px 15px;
+  border: 1px solid #d2d4da;
+  border-radius: 10px;
+  width: 100%;
+  .impactTitle {
+    color: #282a3a;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+    letter-spacing: 1.44px;
+  }
+  .riskCircle {
+    width: 12px;
+    aspect-ratio: 1/1;
+    border-radius: 100px;
+  }
+  .riskCircle.highCircle {
+    background: #da1e28;
+  }
+
+  .riskCircle.mediumCircle {
+    background: #fcc30b;
+  }
+
+  .riskCircle.lowCircle {
+    background: #92c578;
+  }
+  .impactOutput {
+    color: #282a3a;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 120%;
+    letter-spacing: 1.26px;
+  }
+}
+.custom-drawer.ant-drawer .ant-drawer-content-wrapper {
+  max-width: 600px !important;
+
+  .ant-drawer-body {
+    padding: 0px !important;
+    background: #e6ecf0;
+  }
+}

@@ -1,0 +1,225 @@
+.question-container {
+  width: 100%;
+  height: max-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  .question-header {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    button {
+      height: 44px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 4px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 500;
+      gap: 10px;
+      background-color: #435b37;
+      color: #f3f4f8;
+      padding-top: 12px;
+      padding-bottom: 12px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+  }
+
+  .Questions-table {
+    margin-top: 20px;
+    width: 100%;
+
+    .ant-table {
+      width: 100%;
+    }
+    .ant-table-cell a {
+      color: #777986;
+      font-weight: 500;
+      padding-left: 5px;
+    }
+    .ant-table-thead > tr > th {
+      background-color: #e1f3d9;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .ant-table-tbody > tr > td {
+      padding: 12px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .ant-table-tbody > tr:hover {
+      background-color: #f5f5f5;
+    }
+    .question-expendable {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .ant-table-cell-content {
+      width: 200px;
+    }
+  }
+
+  .question-model {
+    .ant-select-selector {
+      min-height: 44px !important;
+      max-height: 88px !important;
+      overflow-y: auto !important;
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    width: 80% !important;
+    .first-row {
+      margin: 10px;
+      align-items: center;
+      h2 {
+        width: auto;
+        font-size: 18px;
+        font-weight: 500;
+        white-space: nowrap;
+      }
+    }
+    .second-row {
+      margin: 10px;
+      align-items: center;
+      h2 {
+        width: auto;
+        font-size: 18px;
+        font-weight: 500;
+        white-space: nowrap;
+      }
+      .radio-group {
+        display: flex;
+      }
+    }
+    .third-row {
+      align-items: start;
+      margin: 10px !important;
+      // align-items: center;
+      width: 100%;
+      h2 {
+        width: auto;
+        font-size: 18px;
+        font-weight: 500;
+        white-space: nowrap;
+      }
+      input {
+        width: 100%;
+        padding: 8px;
+        border-radius: 4px;
+        font-size: 16px;
+        font-weight: 500;
+        transition: background-color 0.3s ease;
+      }
+      button {
+        height: 44px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 4px;
+        text-align: center;
+        font-size: 14px;
+        font-weight: 600 !important;
+        gap: 10px;
+        background-color: #435b37;
+        color: #f3f4f8 !important;
+        padding-top: 12px;
+        padding-bottom: 12px;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+      .ant-col-4 {
+        display: flex;
+        gap: 10px;
+      }
+    }
+  }
+}
+
+// .card__box {
+//   width: 100%;
+//   &.ant-card {
+//     border-color: #d2d4da;
+//   }
+//   label {
+//     display: block;
+//     margin-bottom: 5px;
+//     text-transform: uppercase;
+//     font-weight: 500;
+//   }
+//   .ant-card-body {
+//     padding: 14px 10px;
+//   }
+// }
+
+.gutter-row {
+  padding-left: 8px;
+  padding-right: 8px;
+  // padding-top: 10px;
+}
+
+.textarea-margin {
+  // margin-left: -17vw !important;
+}
+
+.action__icon {
+  .ant-space-item {
+    display: flex;
+    align-items: center;
+    a {
+      background: #d2d4da;
+      width: 30px;
+      height: 30px;
+      text-align: center;
+      line-height: 42px;
+      border-radius: 50%;
+
+      img.action-icons {
+        width: 20px;
+      }
+      &:hover {
+        background: #d3eec6;
+      }
+    }
+  }
+}
+
+:where(.css-dev-only-do-not-override-1hxy43u).ant-select-single {
+  font-size: 14px;
+  height: 42px;
+  width: 100%;
+}
+
+.ant-form-item {
+  margin-bottom: 0 !important;
+}
+.ques-btn {
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600 !important;
+  gap: 10px;
+  background-color: #435b37;
+  color: #f3f4f8 !important;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+
+.board-des-camp{
+  margin-right: 4px;
+}

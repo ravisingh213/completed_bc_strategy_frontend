@@ -1,0 +1,58 @@
+image: node:20.11.1
+
+pipelines:
+  branches:
+    develop:
+      - step:
+          name: Build artifact
+          size: 2x
+          script:
+            - export CI=false
+            - apt-get update
+            - yarn
+            - yarn add --dev @babel/plugin-proposal-private-property-in-object
+            - apt-get install awscli -y
+            - export REACT_APP_AUTH_DOMAIN=$REACT_APP_AUTH_DOMAIN
+            - export REACT_APP_AUTH_CLIENT_ID=$REACT_APP_AUTH_CLIENT_ID
+            - export REACT_APP_API_URL=$REACT_APP_API_URL
+            - export REACT_APP_AUTH_DOMAIN_LINK=$REACT_APP_AUTH_DOMAIN_LINK
+            - export REACT_APP_ME_API_URL=$REACT_APP_ME_API_URL
+            - echo REACT_APP_AUTH_DOMAIN=$REACT_APP_AUTH_DOMAIN >> .env
+            - echo REACT_APP_AUTH_CLIENT_ID=$REACT_APP_AUTH_CLIENT_ID >> .env
+            - echo REACT_APP_API_URL=$REACT_APP_API_URL >> .env
+            - echo REACT_APP_AUTH_DOMAIN_LINK=$REACT_APP_AUTH_DOMAIN_LINK >> .env
+            - echo REACT_APP_ME_API_URL=$REACT_APP_ME_API_URL >> .env
+            - yarn build
+            - export AWS_ACCESS_KEY_ID=$AWS_ACCESS_KEY_ID
+            - export AWS_SECRET_ACCESS_KEY=$AWS_SECRET_ACCESS_KEY
+            - aws s3 cp build/  s3://dev-strategy.bharatcarbon.earth  --recursive
+            - aws configure set preview.cloudfront true
+            - aws cloudfront create-invalidation --distribution-id  E3M02MPB1IA7QU --paths "/*"
+
+
+    stage:
+      - step:
+          name: Build artifact
+          size: 2x
+          script:
+            - export CI=false
+            - apt-get update
+            - yarn
+            - yarn add --dev @babel/plugin-proposal-private-property-in-object
+            - apt-get install awscli -y
+            - export REACT_APP_AUTH_DOMAIN=$REACT_APP_AUTH_DOMAIN_STG
+            - export REACT_APP_AUTH_CLIENT_ID=$REACT_APP_AUTH_CLIENT_ID_STG
+            - export REACT_APP_API_URL=$REACT_APP_API_URL_STG
+            - export REACT_APP_AUTH_DOMAIN_LINK=$REACT_APP_AUTH_DOMAIN_LINK_STG
+            - export REACT_APP_ME_API_URL=$REACT_APP_ME_API_URL_STG
+            - echo REACT_APP_AUTH_DOMAIN=$REACT_APP_AUTH_DOMAIN_STG >> .env
+            - echo REACT_APP_AUTH_CLIENT_ID=$REACT_APP_AUTH_CLIENT_ID_STG >> .env
+            - echo REACT_APP_API_URL=$REACT_APP_API_URL_STG >> .env
+            - echo REACT_APP_AUTH_DOMAIN_LINK=$REACT_APP_AUTH_DOMAIN_LINK_STG >> .env
+            - echo REACT_APP_ME_API_URL=$REACT_APP_ME_API_URL_STG >> .env
+            - yarn build
+            - export AWS_ACCESS_KEY_ID=$AWS_ACCESS_KEY_ID
+            - export AWS_SECRET_ACCESS_KEY=$AWS_SECRET_ACCESS_KEY
+            - aws s3 cp build/  s3://stage-strategy.bharatcarbon.earth  --recursive
+            - aws configure set preview.cloudfront true
+            - aws cloudfront create-invalidation --distribution-id  E2VZ0IE4FY840Y --paths "/*"

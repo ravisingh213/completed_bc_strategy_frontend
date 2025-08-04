@@ -1,0 +1,131 @@
+.disclaimer-card {
+    background-color: #FEF9E8; 
+    border: 1px solid #D2D4DA; 
+    border-radius: 8px;
+    padding: 16px;
+    .description {
+        margin-left: 10px;
+        font-size: 14px;
+        font-weight: 500;
+        color: #5B5D6B;
+      }
+    .disclaimer-head {
+        display: flex;
+        margin-left: 1%;
+        margin-bottom: 10px;
+        gap: 5px;
+        .icon {
+            font-size: 20px;
+            color: #5B5D6B;
+          }
+          .title {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 700;
+            color: #5B5D6B; 
+          }
+    }
+
+  }
+  // .ant-form-item {
+  //   min-width: 100% !important;
+  // }
+
+  .custom-slider-container {
+  margin-top: 20px !important;
+  width: 100% !important;
+    .slider-header {
+      display: flex;
+      align-items: center;
+      justify-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+  
+      h4 {
+        font-size: 16px;
+        font-weight: 600;
+        margin: 0;
+      }
+  
+      .anticon {
+        color: #8c8c8c;
+        cursor: pointer;
+      }
+    }
+  
+    .ant-slider {
+        width: 100%;
+        margin-bottom: 16px;
+        justify-content: center;
+        align-items: center;
+
+
+      // .ant-slider-rail {
+      //   background-color: #d9d9d9; 
+      // }
+      .ant-slider-track {
+        background-color: #003a8c; 
+        height: 14px;
+      }
+      
+      .ant-slider-handle {
+        border-color: #003a8c; 
+        width: 20px;
+        height: 20px;
+        top: 38%;
+      }
+    }
+    .ant-slider-horizontal {
+      .ant-slider-rail {
+        height: 14px;
+        background-color: #ffffff;
+        border: 1px solid #d9d9d9; 
+      }
+    }
+    .ant-slider-step {
+      .ant-slider-dot {
+        display: none;
+      }
+    }
+    .ant-slider-mark {
+      margin-top: 4px;
+      .ant-slider-mark-text {
+        margin-top: 5px;
+        font-size: 12px;
+        color: #8c8c8c;
+      }
+    }
+  
+    .ant-input-number {
+      min-width: 150px;
+      margin-left: 16px;
+      font-size: 14px;
+    }
+  }
+
+  .carbon_offset {
+    margin-top: 10px;
+    .loca__img {
+        overflow: hidden;
+        border-radius: 6px;
+        height: 130px;
+        img {
+            min-width: 80px;
+            min-height: 91px;
+            width: 100%;
+            height: 100%;
+        }
+    }
+    .ant-card-body {
+        padding: 15px !important;
+    }
+    .ant-card .ant-card-head-wrapper {
+      width: 101.8% !important;
+    }
+}
+.carbon_offset_solution {
+  .ant-card-extra {
+    margin-right: 11px !important;
+  }
+
+}
